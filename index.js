@@ -1,5 +1,11 @@
-function  addNumbers(a,b){
-    return a + b;
+function checkEvenOdd(num){
+if(num % 2 === 0){
+    return(`${num} is even`);
+}
+else{
+    return(`${num} is odd`);
+}
 }
 
-console.log(`Result: ${addNumbers(10,20)}`)
+console.log(checkEvenOdd(7));
+console.log(checkEvenOdd(10));
