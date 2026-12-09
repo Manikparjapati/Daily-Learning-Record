@@ -1,7 +1,7 @@
-let fullName = "Manik Parjapati";
-let age = 21;
-let isLearning = true;
+let num1 = 20;
+let num2 = 5;
 
-console.log(`My Name is ${fullName}`);
-console.log(`My age is ${age}`);
-console.log(`I am learning JavaScript: ${isLearning}`);
+console.log(`Addition: ${num1 + num2}`)
+console.log(`Subtraction: ${num1 - num2}`)
+console.log(`Multiplication: ${num1 * num2}`)
+console.log(`Division: ${num1 / num2}`)
