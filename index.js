@@ -1,7 +1,5 @@
-let num1 = 20;
-let num2 = 5;
+function  addNumbers(a,b){
+    return a + b;
+}
 
-console.log(`Addition: ${num1 + num2}`)
-console.log(`Subtraction: ${num1 - num2}`)
-console.log(`Multiplication: ${num1 * num2}`)
-console.log(`Division: ${num1 / num2}`)
+console.log(`Result: ${addNumbers(10,20)}`)
