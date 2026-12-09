@@ -1,11 +1,15 @@
-function checkEvenOdd(num){
-if(num % 2 === 0){
-    return(`${num} is even`);
+function findGreater(a , b){
+if(a > b){
+    return(`${a} is greater`);
+}
+else if (b > a){
+    return(`${b} is greater`);
 }
 else{
-    return(`${num} is odd`);
+    return(`${a} and ${b} is equal`);
 }
 }
 
-console.log(checkEvenOdd(7));
-console.log(checkEvenOdd(10));
+console.log(findGreater(15, 10));
+console.log(findGreater(5 , 20));
+console.log(findGreater(8 , 8));
