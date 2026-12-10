@@ -1,20 +1,14 @@
-import StudentCard from "./components/StudentCard";
+import {useState} from "react";
 
 const App = () => {
-  const students = [
-    { name: "Rahul Sharma", course: "React JS" },
-    { name: "Priya Verma", course: "JavaScript" },
-    { name: "Amit Kumar", course: "Node.js" },
-  ];
+
+  const [isVisible,setIsVisible] = useState(true);
+
   return (
     <>
-     <h1>Students Details</h1>
-
-      {students.map((student, index) => {
-       return <div key={index}>
-          <StudentCard name={student.name} course={student.course} />
-        </div>;
-      })}
+      <h1>{isVisible ? "Hello React!" : ""}</h1>
+      <button onClick={()=> setIsVisible(false) } >Hide</button>
+      <button onClick={()=> setIsVisible(true) } >Show</button>
     </>
   );
 };
