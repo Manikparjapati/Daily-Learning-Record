@@ -1,14 +1,16 @@
 const App = () => {
- const num1 = 25;
-const num2 = 15;
+  const isEnrolled = true;
+  const name = "Manik Parjapati";
+  const course = "React Development";
 
   return (
     <>
-      <h1>Calculator</h1>
-      <p>Addition: {num1 + num2}</p>
-      <p>Subtraction: {num1 - num2}</p>
-      <p>Multiplication: {num1 * num2}</p>
-      <p>Division: {num1 / num2}</p>
+      <>
+        <h1>Student Profile</h1>
+        <p>Name: {name}</p>
+        <p>Course: {course}</p>
+        <p>Enrolled: {isEnrolled ? "Successfully" : "Not Enrolled"}</p>
+      </>
     </>
   );
 };
