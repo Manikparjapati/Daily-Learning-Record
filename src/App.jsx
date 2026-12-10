@@ -1,16 +1,20 @@
-const App = () => {
-  const isEnrolled = true;
-  const name = "Manik Parjapati";
-  const course = "React Development";
+import StudentCard from "./components/StudentCard";
 
+const App = () => {
+  const students = [
+    { name: "Rahul Sharma", course: "React JS" },
+    { name: "Priya Verma", course: "JavaScript" },
+    { name: "Amit Kumar", course: "Node.js" },
+  ];
   return (
     <>
-      <>
-        <h1>Student Profile</h1>
-        <p>Name: {name}</p>
-        <p>Course: {course}</p>
-        <p>Enrolled: {isEnrolled ? "Successfully" : "Not Enrolled"}</p>
-      </>
+     <h1>Students Details</h1>
+
+      {students.map((student, index) => {
+       return <div key={index}>
+          <StudentCard name={student.name} course={student.course} />
+        </div>;
+      })}
     </>
   );
 };
