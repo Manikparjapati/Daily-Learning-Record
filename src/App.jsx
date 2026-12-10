@@ -1,14 +1,47 @@
-import {useState} from "react";
+import { useState } from "react";
 
 const App = () => {
-
-  const [isVisible,setIsVisible] = useState(true);
+  const [student, setStudent] = useState({
+    name: "Manik Parjapati",
+    age: 20,
+    course: "React Development",
+  });
 
   return (
     <>
-      <h1>{isVisible ? "Hello React!" : ""}</h1>
-      <button onClick={()=> setIsVisible(false) } >Hide</button>
-      <button onClick={()=> setIsVisible(true) } >Show</button>
+      <h1>Name: {student.name} </h1>
+      <h1>Age: {student.age} </h1>
+      <h1>Course: {student.course} </h1>
+      <button
+        onClick={() =>
+          setStudent({
+            ...student,
+            course: "Advanced React",
+          })
+        }
+      >
+        Update Course
+      </button>
+      <button
+        onClick={() =>
+          setStudent({
+            ...student,
+            age: student.age + 1,
+          })
+        }
+      >
+        Update Age
+      </button>
+      <button
+        onClick={() =>
+          setStudent({
+            ...student,
+            name: "Rahul",
+          })
+        }
+      >
+        Update Name
+      </button>
     </>
   );
 };
