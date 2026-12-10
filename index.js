@@ -1,15 +1,8 @@
-function findGreater(a , b){
-if(a > b){
-    return(`${a} is greater`);
-}
-else if (b > a){
-    return(`${b} is greater`);
-}
-else{
-    return(`${a} and ${b} is equal`);
-}
+function calculateDiscount(price , discount){
+let finalPrice = price - ((price*discount)/100)
+return finalPrice;
 }
 
-console.log(findGreater(15, 10));
-console.log(findGreater(5 , 20));
-console.log(findGreater(8 , 8));
+console.log(calculateDiscount(1000, 10));
+console.log(calculateDiscount(2000, 25));
+console.log(calculateDiscount(500, 0));
